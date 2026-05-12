@@ -1,0 +1,13 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#9333ea" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" rx="40" fill="url(#gradA)" />
+  <circle cx="320" cy="420" r="110" fill="rgba(255,255,255,0.15)" />
+  <circle cx="860" cy="320" r="170" fill="rgba(255,255,255,0.18)" />
+  <rect x="220" y="450" width="760" height="220" rx="24" fill="rgba(255,255,255,0.18)" />
+  <text x="600" y="520" font-family="Arial, sans-serif" font-size="72" fill="#ffffff" text-anchor="middle">Ibadah Utama</text>
+</svg>

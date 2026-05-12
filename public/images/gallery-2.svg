@@ -1,0 +1,11 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" rx="40" fill="url(#gradB)" />
+  <path d="M280 260 C320 160 480 130 620 260 C760 390 880 420 930 340" stroke="rgba(255,255,255,0.2)" stroke-width="150" fill="none" />
+  <text x="600" y="520" font-family="Arial, sans-serif" font-size="72" fill="#ffffff" text-anchor="middle">Pelayanan Musik</text>
+</svg>
